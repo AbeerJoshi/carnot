@@ -16,7 +16,7 @@ Carnot, is a markdown editor for Windows \
 - Powerful and fast
 - No login, no ads, completely free
 
-## 📥 Download
+## Download
 
 ### Installation
 
