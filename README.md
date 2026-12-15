@@ -18,7 +18,7 @@ Carnot, is a markdown editor for Windows \
 
 ## 📥 Download
 
-### 🚀 Installation
+### Installation
 
 1. Download `Zipped folder`
    <img width="1577" height="659" alt="image" src="https://github.com/user-attachments/assets/2aadc462-e805-4c5f-ad52-e9418a35b1c8" />
